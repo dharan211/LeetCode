@@ -11,4 +11,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1768-merge-strings-alternately](https://github.com/dharan211/LeetCode/tree/master/1768-merge-strings-alternately) |
+## Array
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/dharan211/LeetCode/tree/master/1929-concatenation-of-array) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/dharan211/LeetCode/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
