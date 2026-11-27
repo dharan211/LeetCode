@@ -6,10 +6,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0344-reverse-string](https://github.com/dharan211/LeetCode/tree/master/0344-reverse-string) |
 | [1768-merge-strings-alternately](https://github.com/dharan211/LeetCode/tree/master/1768-merge-strings-alternately) |
 ## String
 |  |
 | ------- |
+| [0344-reverse-string](https://github.com/dharan211/LeetCode/tree/master/0344-reverse-string) |
 | [1768-merge-strings-alternately](https://github.com/dharan211/LeetCode/tree/master/1768-merge-strings-alternately) |
 ## Array
 |  |
