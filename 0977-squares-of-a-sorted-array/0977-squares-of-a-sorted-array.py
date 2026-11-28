@@ -1,17 +1,7 @@
 class Solution:
     def sortedSquares(self, nums: list[int]) -> list[int]:
-        left = 0
-        right = len(nums)-1
-        result = []
-
-        while left<=right:
-            if abs(nums[left])>abs(nums[right]):
-                result.append(nums[left]**2)
-                left+=1
-            else:
-                result.append(nums[right]**2)
-                right-=1
-
-        result.reverse()
-
-        return result
+        x = []
+        for i in nums:
+            x.append(i**2)
+        
+        return sorted(x)
