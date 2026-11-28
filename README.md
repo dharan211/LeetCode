@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/dharan211/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0035-search-insert-position](https://github.com/dharan211/LeetCode/tree/master/0035-search-insert-position) |
+| [0217-contains-duplicate](https://github.com/dharan211/LeetCode/tree/master/0217-contains-duplicate) |
 | [0485-max-consecutive-ones](https://github.com/dharan211/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [1929-concatenation-of-array](https://github.com/dharan211/LeetCode/tree/master/1929-concatenation-of-array) |
 ## Simulation
@@ -45,10 +46,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/dharan211/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/dharan211/LeetCode/tree/master/0242-valid-anagram) |
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/dharan211/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/dharan211/LeetCode/tree/master/0242-valid-anagram) |
 ## Recursion
 |  |
