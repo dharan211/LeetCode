@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/dharan211/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0035-search-insert-position](https://github.com/dharan211/LeetCode/tree/master/0035-search-insert-position) |
+| [0066-plus-one](https://github.com/dharan211/LeetCode/tree/master/0066-plus-one) |
 | [0217-contains-duplicate](https://github.com/dharan211/LeetCode/tree/master/0217-contains-duplicate) |
 | [0485-max-consecutive-ones](https://github.com/dharan211/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [0977-squares-of-a-sorted-array](https://github.com/dharan211/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/dharan211/LeetCode/tree/master/0050-powx-n) |
+| [0066-plus-one](https://github.com/dharan211/LeetCode/tree/master/0066-plus-one) |
 | [1903-largest-odd-number-in-string](https://github.com/dharan211/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 ## Greedy
 |  |
