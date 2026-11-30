@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/dharan211/LeetCode/tree/master/0014-longest-common-prefix) |
+| [0067-add-binary](https://github.com/dharan211/LeetCode/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/dharan211/LeetCode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/dharan211/LeetCode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/dharan211/LeetCode/tree/master/0344-reverse-string) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/dharan211/LeetCode/tree/master/0067-add-binary) |
 | [1929-concatenation-of-array](https://github.com/dharan211/LeetCode/tree/master/1929-concatenation-of-array) |
 | [3925-concatenate-array-with-reverse](https://github.com/dharan211/LeetCode/tree/master/3925-concatenate-array-with-reverse) |
 ## Math
@@ -44,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0050-powx-n](https://github.com/dharan211/LeetCode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/dharan211/LeetCode/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/dharan211/LeetCode/tree/master/0067-add-binary) |
 | [1903-largest-odd-number-in-string](https://github.com/dharan211/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 ## Greedy
 |  |
@@ -75,4 +78,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/dharan211/LeetCode/tree/master/0035-search-insert-position) |
 | [0349-intersection-of-two-arrays](https://github.com/dharan211/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/dharan211/LeetCode/tree/master/0067-add-binary) |
 <!---LeetCode Topics End-->
