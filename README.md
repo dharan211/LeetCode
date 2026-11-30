@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/dharan211/LeetCode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/dharan211/LeetCode/tree/master/0067-add-binary) |
 | [0268-missing-number](https://github.com/dharan211/LeetCode/tree/master/0268-missing-number) |
+| [0509-fibonacci-number](https://github.com/dharan211/LeetCode/tree/master/0509-fibonacci-number) |
 | [1903-largest-odd-number-in-string](https://github.com/dharan211/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 ## Greedy
 |  |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/dharan211/LeetCode/tree/master/0050-powx-n) |
+| [0509-fibonacci-number](https://github.com/dharan211/LeetCode/tree/master/0509-fibonacci-number) |
 ## Binary Search
 |  |
 | ------- |
@@ -88,4 +90,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/dharan211/LeetCode/tree/master/0067-add-binary) |
 | [0268-missing-number](https://github.com/dharan211/LeetCode/tree/master/0268-missing-number) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/dharan211/LeetCode/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/dharan211/LeetCode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
