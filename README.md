@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/dharan211/LeetCode/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/dharan211/LeetCode/tree/master/0066-plus-one) |
 | [0217-contains-duplicate](https://github.com/dharan211/LeetCode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/dharan211/LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/dharan211/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/dharan211/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [0977-squares-of-a-sorted-array](https://github.com/dharan211/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/dharan211/LeetCode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/dharan211/LeetCode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/dharan211/LeetCode/tree/master/0067-add-binary) |
+| [0268-missing-number](https://github.com/dharan211/LeetCode/tree/master/0268-missing-number) |
 | [1903-largest-odd-number-in-string](https://github.com/dharan211/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 ## Greedy
 |  |
@@ -61,12 +63,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0217-contains-duplicate](https://github.com/dharan211/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/dharan211/LeetCode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/dharan211/LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/dharan211/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 ## Sorting
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/dharan211/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/dharan211/LeetCode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/dharan211/LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/dharan211/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0977-squares-of-a-sorted-array](https://github.com/dharan211/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 ## Recursion
@@ -77,9 +81,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/dharan211/LeetCode/tree/master/0035-search-insert-position) |
+| [0268-missing-number](https://github.com/dharan211/LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/dharan211/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/dharan211/LeetCode/tree/master/0067-add-binary) |
+| [0268-missing-number](https://github.com/dharan211/LeetCode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
