@@ -1,18 +1,15 @@
 class Solution:
     def isValid(self, s: str) -> bool:
         stack = []
-        for ch in s:
-            if ch in '({[':
-                stack.append(ch)
+        clostToOpen = {')' : '(', ']' : '[', '}' : '{'}
+        
+        for c in s:
+            if c in clostToOpen:
+                if stack and stack[-1] == clostToOpen[c]:
+                    stack.pop()
+                else:
+                    return False
             else:
-                if not stack:
-                    return False
-
-                top = stack.pop()
-
-                if (ch == ')' and top != '(') or (ch == '}' and top !='{') or (ch == ']' and top != '['):
-                    return False
-    
-        return len(stack) == 0
-
-                
+                stack.append(c)
+        
+        return True if not stack else False
