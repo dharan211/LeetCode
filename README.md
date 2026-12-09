@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/dharan211/LeetCode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/dharan211/LeetCode/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/dharan211/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [0392-is-subsequence](https://github.com/dharan211/LeetCode/tree/master/0392-is-subsequence) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/dharan211/LeetCode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0977-squares-of-a-sorted-array](https://github.com/dharan211/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1768-merge-strings-alternately](https://github.com/dharan211/LeetCode/tree/master/1768-merge-strings-alternately) |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/dharan211/LeetCode/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/dharan211/LeetCode/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/dharan211/LeetCode/tree/master/0389-find-the-difference) |
+| [0392-is-subsequence](https://github.com/dharan211/LeetCode/tree/master/0392-is-subsequence) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/dharan211/LeetCode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [1528-shuffle-string](https://github.com/dharan211/LeetCode/tree/master/1528-shuffle-string) |
 | [1768-merge-strings-alternately](https://github.com/dharan211/LeetCode/tree/master/1768-merge-strings-alternately) |
@@ -128,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0392-is-subsequence](https://github.com/dharan211/LeetCode/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/dharan211/LeetCode/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
