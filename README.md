@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/dharan211/LeetCode/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/dharan211/LeetCode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/dharan211/LeetCode/tree/master/0075-sort-colors) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/dharan211/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0169-majority-element](https://github.com/dharan211/LeetCode/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/dharan211/LeetCode/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/dharan211/LeetCode/tree/master/0217-contains-duplicate) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/dharan211/LeetCode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/dharan211/LeetCode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/dharan211/LeetCode/tree/master/0067-add-binary) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/dharan211/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/dharan211/LeetCode/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/dharan211/LeetCode/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/dharan211/LeetCode/tree/master/0268-missing-number) |
@@ -187,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/dharan211/LeetCode/tree/master/0020-valid-parentheses) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/dharan211/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0844-backspace-string-compare](https://github.com/dharan211/LeetCode/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/dharan211/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Bracket Sequences
