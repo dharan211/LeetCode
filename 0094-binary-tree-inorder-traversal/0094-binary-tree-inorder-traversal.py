@@ -7,13 +7,11 @@
 class Solution:
     def inorderTraversal(self, root: TreeNode | None) -> list[int]:
         res = []
-        def _traverse(node: Node | None):
-            res = []
         def dfs(node: TreeNode | None) -> None:
             if not node:
                 return
-            dfs(node.left)          # Explore left subtree
-            res.append(node.val)    # Process current node (Inorder)
-            dfs(node.right)         # Explore right subtree
+            dfs(node.left)         
+            res.append(node.val)    
+            dfs(node.right)         
         dfs(root)
         return res
