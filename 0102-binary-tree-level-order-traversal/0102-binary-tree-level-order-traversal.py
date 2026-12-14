@@ -7,7 +7,6 @@
 class Solution:
     def levelOrder(self, root: TreeNode | None) -> list[list[int]]:
         res = []
-
         q = collections.deque()
         q.append(root)
 
@@ -23,3 +22,6 @@ class Solution:
             if level:
                 res.append(level)
         return res
+                
+
+        
