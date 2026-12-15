@@ -9,15 +9,15 @@ class Solution:
         res = []
         q = deque([root] if root else [])
         while q:
-            size = len(q)
-            level = [0] * size
-            for i in range(size):
+            level = []
+            for i in range(len(q)):
                 node = q.popleft()
-                idx = size - i - 1 if len(res) % 2 else i
-                level[idx] = node.val
+                level.append(node.val)
                 if node.left:
                     q.append(node.left)
                 if node.right:
                     q.append(node.right)
+            if len(res) % 2:
+                level.reverse()
             res.append(level)
         return res
