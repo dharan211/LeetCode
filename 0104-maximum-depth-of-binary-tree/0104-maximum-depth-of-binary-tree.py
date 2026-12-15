@@ -5,7 +5,16 @@
 #         self.left = left
 #         self.right = right
 class Solution:
+    #recursive approach
     def maxDepth(self, root: TreeNode | None) -> int:
+        if not root:
+            return 0
+        
+        return 1+ max(self.maxDepth(root.left), self.maxDepth(root.right))
+
+
+#iterative approach
+"""
         res = []
 
         q = collections.deque()
@@ -23,4 +32,4 @@ class Solution:
             if level:
                 res.append(level)
         return len(res)
-        
+"""
