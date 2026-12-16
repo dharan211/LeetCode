@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/dharan211/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/dharan211/LeetCode/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/dharan211/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/dharan211/LeetCode/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/dharan211/LeetCode/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/dharan211/LeetCode/tree/master/0141-linked-list-cycle) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/dharan211/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/dharan211/LeetCode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/dharan211/LeetCode/tree/master/0035-search-insert-position) |
+| [0042-trapping-rain-water](https://github.com/dharan211/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0066-plus-one](https://github.com/dharan211/LeetCode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/dharan211/LeetCode/tree/master/0075-sort-colors) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/dharan211/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -151,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/dharan211/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0392-is-subsequence](https://github.com/dharan211/LeetCode/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/dharan211/LeetCode/tree/master/0509-fibonacci-number) |
 ## Memoization
@@ -201,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/dharan211/LeetCode/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/dharan211/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/dharan211/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/dharan211/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/dharan211/LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
@@ -234,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/dharan211/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/dharan211/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/dharan211/LeetCode/tree/master/0739-daily-temperatures) |
 ## Queue
